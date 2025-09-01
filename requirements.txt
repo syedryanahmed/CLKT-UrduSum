@@ -1,0 +1,22 @@
+# Core requirements
+torch==2.0.1
+transformers==4.35.0
+adapters==0.2.0
+datasets==2.14.0
+
+# Data processing
+pandas==2.0.3
+numpy>=1.21.2
+nltk>=3.6.3
+
+# Evaluation
+rouge-score>=0.1.2
+
+# Utilities
+tqdm>=4.62.1
+huggingface-hub>=0.16.4
+filelock>=3.0.0
+
+# Jupyter (if needed for development)
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
